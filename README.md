@@ -5,7 +5,7 @@ My solutions to LeetCode problems.
 <!-- stats:start -->
 | Easy | Medium | Hard | Total |
 |:---:|:---:|:---:|:---:|
-| 3 | 9 | 3 | 15 |
+| 3 | 10 | 3 | 16 |
 <!-- stats:end -->
 
 ## Problems
@@ -28,4 +28,5 @@ My solutions to LeetCode problems.
 | 3934 | [Smallest Unique Subarray](https://leetcode.com/problems/smallest-unique-subarray/) | Hard | Array, Hash Table, Binary Search, Rolling Hash, Suffix Array, Hash Function | [Python3](Hard/3934-smallest-unique-subarray/solution.py) |
 | 3946 | [Maximum Number of Items From Sale I](https://leetcode.com/problems/maximum-number-of-items-from-sale-i/) | Medium | Array, Dynamic Programming, Greedy | [Python3](Medium/3946-maximum-number-of-items-from-sale-i/solution.py) |
 | 3947 | [Maximum Number of Items From Sale II](https://leetcode.com/problems/maximum-number-of-items-from-sale-ii/) | Medium | Array, Greedy, Sorting, Heap (Priority Queue) | [Python3](Medium/3947-maximum-number-of-items-from-sale-ii/solution.py) |
+| 3983 | [Subsequence After One Replacement](https://leetcode.com/problems/subsequence-after-one-replacement/) | Medium | Two Pointers, String | [Python3](Medium/3983-subsequence-after-one-replacement/solution.py) |
 <!-- problems:end -->
